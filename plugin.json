@@ -1,0 +1,17 @@
+{
+  "name": "agy-perf-profiler",
+  "displayName": "AGY Perf Profiler",
+  "description": "Evidence-driven performance auditing, hot-path profiling, and bundle size reduction for C++, Python, and JS/TS.",
+  "version": "1.0.0",
+  "author": {
+    "name": "heavyless",
+    "url": "https://github.com/heavyless"
+  },
+  "repository": "https://github.com/heavyless/agy-perf-profiler-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Profile this function and eliminate unnecessary allocations or O(n^2) loops",
+    "Audit our frontend bundle and identify the heaviest dependencies to trim",
+    "Design a repeatable microbenchmark before and after optimizing this module"
+  ]
+}
